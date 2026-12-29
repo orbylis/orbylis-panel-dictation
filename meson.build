@@ -5,14 +5,14 @@ project(
     meson_version: '>= 0.58.0'
 )
 
-gettext_name = 'com.oculusdesktop.panel.' + meson.project_name()
+gettext_name = 'org.orbylis.panel.' + meson.project_name()
 i18n = import('i18n')
 
 prefix = get_option('prefix')
 libdir = prefix / get_option('libdir')
 
 add_global_arguments('-DGETTEXT_PACKAGE="@0@"'.format(gettext_name), language:'c')
-add_project_arguments('-DG_LOG_DOMAIN="com.oculusdesktop.panel.dictation"', language:'c')
+add_project_arguments('-DG_LOG_DOMAIN="org.orbylis.panel.dictation"', language:'c')
 
 wingpanel_dep = dependency('wingpanel-9')
 wingpanel_indicatorsdir = wingpanel_dep.get_variable('indicatorsdir', pkgconfig_define: ['libdir', libdir])

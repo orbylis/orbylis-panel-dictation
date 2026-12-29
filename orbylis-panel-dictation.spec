@@ -1,10 +1,10 @@
 
-Name:           oculus-panel-dictation
+Name:           orbylis-panel-dictation
 Version:        27.0
 Release:        %autorelease -b 7
 Summary:        Dictation indicator for the panel
 License:        GPL-2.0-or-later AND GPL-3.0-or-later
-URL:            https://github.com/oculus-desktop/oculus-panel-dictation
+URL:            https://github.com/orbylis/orbylis-panel-dictation
 # This spec lives in the source repository; the archive is "git archive" of the released commit
 Source0:        %{name}-%{version}.tar.gz
 
@@ -45,7 +45,7 @@ xvfb-run -a -s '-screen 0 1280x800x24' dbus-run-session -- meson test -C %{_vpat
 %files
 %license COPYING
 %{_libdir}/wingpanel-9/
-%{_metainfodir}/com.oculusdesktop.panel.dictation.metainfo.xml
+%{_metainfodir}/org.orbylis.panel.dictation.metainfo.xml
 
 %changelog
 %autochangelog
